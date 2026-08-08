@@ -1,6 +1,6 @@
 {
 	"name": "@drcomgenius/n8n-nodes-pdf-inspector",
-	"version": "0.1.0",
+	"version": "0.1.1",
 	"description": "Fast PDF classification and region-based text extraction (native Rust via napi).",
 	"keywords": [
 		"n8n-community-node-package",
